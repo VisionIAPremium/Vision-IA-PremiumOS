@@ -8,6 +8,7 @@ Le tableau de bord du projet. **Une ligne par élément.** Mise à jour : 2026-1
 |---|---|---|---|---|
 | GLOBAL AI CORE | Identité, permissions, quotas, modules et orchestration | Vision-IA-PremiumOS + VISION-INFINIE. | En cours — socle local Python documenté; interface et tests locaux à valider | [Fiche](projets/global-ai-core.md) |
 | VISION INFINIE | Cœur IA local : connaissances, mémoire, agents, gouvernance et API locale | [VISION-INFINIE.](https://github.com/VisionIAPremium/VISION-INFINIE.) | Code présent; audit et tests locaux non encore exécutés dans cette session | [README](https://github.com/VisionIAPremium/VISION-INFINIE./blob/main/README.md) |
+| Business Flow OS | Suivi des demandes, responsables, échéances et opérations des petites structures | [Prototype](https://github.com/VisionIAPremium/VISION-INFINIE./tree/main/business-os) | Prototype v0.1 déployé; validation utilisateur à faire | [Application](https://vision-ia-business-os.vercel.app) · [Fiche](projets/business-flow-os.md) |
 | OMNIX | Premier produit à valider par un prototype éducatif | Projet existant à auditer | En attente — ne pas lancer de paiements ni de publication commerciale | À documenter |
 | CareerOS | Parcours compétences, formation et carrière | À définir | Prototype | À documenter |
 | Business OS | Pilotage des opérations et finances | À définir | Planifié | À documenter |
