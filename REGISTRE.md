@@ -20,6 +20,7 @@ Le tableau de bord du projet. **Une ligne par élément.** Mise à jour : 2026-1
 | Outil | Rôle | Compte / coût | Statut vérifié |
 |---|---|---|---|
 | GitHub | Code source, historique, documentation et CI | VisionIAPremium; Free | Connecté; 3 dépôts accessibles |
+| Vercel | Hébergement de prototypes web | Équipe Hobby; forfait gratuit avec limites | Projet vision-ia-business-os créé; déploiement READY |
 | Python + SQLite + JSON | Cœur applicatif et stockage local | Gratuit, sans abonnement | Code présent dans VISION-INFINIE.; exécution locale à valider |
 | Supabase | Backend hébergé optionnel | Projet existant wpveoqnyypncmgupitpz; Free-first | Gestion du projet accessible; accès SQL via connecteur en erreur d'authentification |
 | Bubble | Interface no-code existante | Version de développement gratuite | Application test uniquement; pas de déploiement live |
